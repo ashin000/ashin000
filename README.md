@@ -1,41 +1,53 @@
-<h1 align="center">Ashin R</h1>
+<img src="assets/horizon.svg" width="100%" alt="Ashin R · AI &amp; Data Science">
+
+<img src="assets/commits.svg" width="100%" alt="296 total commits by Ashin R across GitHub as of 26 December 2026">
 
 <p align="center">
-  <strong>B.Tech in Artificial Intelligence &amp; Data Science · Class of 2028</strong><br>
-  St. Xavier’s Catholic College of Engineering · Tamil Nadu, India
+  <a href="https://ashin-pa2.pages.dev/"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/ashin-r-05a4b9325/"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://jee-crc.pages.dev/"><strong>JEEgen ↗</strong></a>
 </p>
 
-<p align="center">
-  <a href="https://ashin-pa2.pages.dev/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/ashin-r-05a4b9325/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://jee-crc.pages.dev/"><strong>Try JEEgen ↗</strong></a>
-</p>
+I build **offline-first apps** and explore local language models and computer vision. I’m studying AI & Data Science at **St. Xavier’s Catholic College of Engineering** in Tamil Nadu, India (Class of 2028).
 
-I build software that keeps working when the internet drops. I’m especially interested in local language models, computer vision and tools for students.
+## Selected projects
 
-## JEEgen · JEE and NEET practice
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jee-crc.pages.dev/"><img src="assets/jeegen.svg" width="100%" alt="JEEgen · Try the live app"></a>
+      <p>Practise <strong>61 JEE and NEET topics</strong> offline. Recent mistakes guide your revision plan.</p>
+      <a href="https://jee-crc.pages.dev/"><strong>Try it</strong></a> · <a href="https://github.com/ashin000/Jee">Source</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ashin000/Ai-mobile-"><img src="assets/aura.svg" width="100%" alt="AURA · Android launcher and desktop assistant"></a>
+      <p>Search your notes and run local AI models on a Windows PC from an Android launcher.</p>
+      <a href="https://github.com/ashin000/Ai-mobile-">Source</a> · <a href="https://github.com/ashin000/Ai-mobile-#offline-first-run-on-windows">Setup</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ashin000/Hand-Gestures-mouse-"><img src="assets/mouse.svg" width="100%" alt="Virtual Mouse · Webcam gesture control"></a>
+      <p>Use a webcam and MediaPipe to move your cursor with a fingertip. Pinch to click.</p>
+      <a href="https://github.com/ashin000/Hand-Gestures-mouse-/blob/main/main.py">Code</a> · <a href="https://github.com/ashin000/Hand-Gestures-mouse-#setup-windows">Setup</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ashin000/crowdcare-main"><img src="assets/crowdcare.svg" width="100%" alt="CrowdCare · Civic issue reporting"></a>
+      <p>Report a broken streetlight and track the repair from assignment to resolution.</p>
+      <a href="https://github.com/ashin000/crowdcare-main">Source</a> · <a href="https://github.com/ashin000/crowdcare-main#1-install--run-windows">Setup</a>
+    </td>
+  </tr>
+</table>
 
-<img align="right" width="142" alt="JEEgen’s study companion reading a book" src="https://raw.githubusercontent.com/ashin000/Jee/506742a4f935c42b0eb6f9137eda2f13b306f132/src/assets/tutor.svg">
+Try `3 MCQs on projectile motion` in **[JEEgen](https://jee-crc.pages.dev/)** without signing in. Explore the [revision planner](https://github.com/ashin000/Jee/blob/main/src/study.js) or [test suite](https://github.com/ashin000/Jee/tree/main/tests).
 
-Students can take timed tests and review mistakes across **61 topics**. I built a [revision planner](https://github.com/ashin000/Jee/blob/main/src/study.js) that uses the last ten graded answers per topic to prioritise weaker areas and adjust difficulty.
+## Tools I use
 
-The offline version packs practice tests and worked solutions into a single HTML file. I also added an optional AI tutor for explanations in English, Tamil and Tanglish.
-
-**[Open the demo](https://jee-crc.pages.dev/)** and type `3 MCQs on projectile motion` to try it without signing in.
-
-[Source code](https://github.com/ashin000/Jee) · [Tests](https://github.com/ashin000/Jee/tree/main/tests) · `React` `Vite` `Firebase`
-
-## More projects
-
-| Project | How it works |
-| --- | --- |
-| [**AURA**](https://github.com/ashin000/Ai-mobile-) | A Kotlin launcher pairs with a Windows assistant that searches local notes, runs models through Ollama and asks before acting on the desktop. |
-| [**Virtual Mouse**](https://github.com/ashin000/Hand-Gestures-mouse-) | MediaPipe tracks your fingertip to move the cursor. Pinch to click. The [Python code](https://github.com/ashin000/Hand-Gestures-mouse-/blob/main/main.py) smooths motion and limits repeat clicks. |
-| [**CrowdCare**](https://github.com/ashin000/crowdcare-main) | Residents report issues like broken streetlights and follow repairs. Municipal staff assign work and post updates through a React and Firebase dashboard. |
+`Python` `scikit-learn` `MediaPipe` `Ollama` `Kotlin` `React` `Firebase` `Cloudflare`
 
 ## Experience
 
-- During my internship at **Azentra Global**, I prepared industrial data and trained predictive models with Python and scikit-learn.
-- My team’s **CrowdCare** project passed our college’s Smart India Hackathon screening.
+- **ML internship at Azentra Global** · I trained predictive models on industrial data using Python and scikit-learn.
+- **Smart India Hackathon** · My team’s CrowdCare project passed our college screening.
 
-I’m open to **applied AI and software engineering internships**. [Get in touch](https://ashin-pa2.pages.dev/#contact)
+I’m open to **applied AI and software engineering internships**. [Get in touch ↗](https://ashin-pa2.pages.dev/#contact)
